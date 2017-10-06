@@ -2,4 +2,4 @@
 
 wiki編集てすとだよー
 
-[File](Files/File.md)
+[File](Files/File)
